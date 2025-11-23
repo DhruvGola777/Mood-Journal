@@ -1,0 +1,137 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif,'poppins';
+}
+body{
+  height: 100vh;
+  background-color: #d1f8eb;
+}
+nav{
+  display: flex;
+  justify-content: space-between;
+  background-color: #0af61a;
+  height: 30%;
+  width: 100vw;
+}
+li{
+  font-size: 2rem;
+  padding: 10px;
+  list-style: none;
+  text-decoration: none;
+  font-weight: bold;
+}
+ul{
+  display: flex;
+  gap: 30px;
+}
+.selected{
+  margin: 6px;
+  background-color: white;
+  border-radius: 50px;
+  transition: all 0.5s ease;
+}
+.main{
+  height: 65vh;
+  width: 60%;
+  margin: 10% auto ;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.parent{
+  height: 100%;
+  width: 100%;
+  border: 5px solid green;
+  border-radius: 40px;
+  font-size: 30px;
+}
+h1{
+  text-align: center;
+}
+.button{
+  display: flex;
+  justify-content: center;
+  margin-bottom: 10%;
+}
+#btn{
+  height: 90%;
+  width: 80%;
+  color: rgb(255, 255, 255);
+  background-color: rgb(39, 211, 39);
+  font-size: 30px;
+  border-radius: 40px;
+  border-radius: 2px solid white;
+}
+.emoji-container{
+  display: flex;
+  justify-content: space-around;
+  margin: 5px auto;
+  border: 3px solid green;
+  border-radius: 40px;
+  padding: 5px;
+  background-color: white;
+  width: 90%;
+  cursor: pointer;
+}
+.save{
+  border: 5px solid green;
+  border-radius: 40px;
+  width: 85%;
+  height: 85%;
+  font-size: 30px;
+  text-decoration: underline;
+  display: flex;
+  flex-direction: column;
+}
+.container{
+  height: 89vh;
+  width: 100%;
+  background-color:#d1f8eb;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.textarea{
+  display: flex;
+  justify-content: center;
+}
+#text{
+  width: 90%;
+  font-size: 1.2rem;
+  margin: 10px auto;
+}
+.selectedEmoji{
+  background-color: #11d458;
+}
+.card{
+  height: 30%;
+  width: 50%;
+  box-shadow: 5px 5px 5px hsla(0, 0%, 0%, 0.3);
+  border-radius: 10px;
+  border: 1px solid hsla(0, 0%, 80%);
+  text-align: left;
+  margin:10px;
+  text-decoration:none;
+}
+.grid{
+  display: flex;
+  flex: 1;
+  flex-wrap: wrap;
+  gap: 10px;
+  overflow: auto;
+}
+.text{
+  font-size:1.2rem;
+}
+.emoji{
+  text-align: center;
+}
+.date{
+  font-size:1.2rem;
+}
+.time{
+  display: flex;
+  justify-content: space-between;
+}
